@@ -6,4 +6,4 @@
 *     What is the Ubuntu GNOME Shell?
 *     How do I install software from the command line?
 
-1ujii### Things I want to know more about
+### Things I want to know more about
