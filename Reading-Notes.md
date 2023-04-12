@@ -9,6 +9,6 @@
 ## Things I want to know more about
 - Resetting CMOS battery with jumpers? Is the use of a replaceable battery on ALL devices? 
 
-
+-How to reset Admin password without the password?  Battery and power were removed for 20mins and reconnected. Ran BIOS setup and Admin password still remained.  Had to type it in then enter "new" password by keeping it blank and accepting. 
 
 
