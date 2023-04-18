@@ -1,4 +1,4 @@
-# [What is an ISO file?](https://www.lifewire.com/iso-file-2625923): Only read sections 1.1 - 1.4 inclusively.
+# [What is an ISO file?](https://www.lifewire.com/iso-file-2625923): 
 
 1. What is an ISO File?
 An ISO file, often called an ISO image, is a single file that's a perfect representation of an entire CD, DVD, or BD. The entire contents of a disc can be precisely duplicated in a single ISO file.
