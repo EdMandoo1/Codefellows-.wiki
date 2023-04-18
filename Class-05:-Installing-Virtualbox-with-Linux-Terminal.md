@@ -6,5 +6,5 @@ Compared with graphics, text is very light on resources. Even on machines from t
 * **What are the commands to change directories, list the file’s contents and rename/move files?** 
 Change directories (cd), to list their contents (ls), to rename or move files (mv).
 
-* **What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?** relative path is whatever you directly you are currently in that is what the commands will work.  The absolute path does not have the restriction to current directory.  You can use / to go to root directory.  I believe it is like similar to an override but not like sudo. 
-* **Explain what Linux is, using anything except English.** Linux is a more modernized version of Unix/MS-DOS where you can control the computer through typed commmands using the computers own language.  This is a user interface in raw form without GUI.  
+* **What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?** relative path is whatever you directly you are currently in that is what the commands will work.  The absolute path does not have the restriction to the current directory.  You can use / to go to root directory.  I believe it is like similar to an override but not like sudo. 
+* **Explain what Linux is, using anything except English.** Linux is a more modernized version of Unix/MS-DOS where you can control the computer through typed commands using the computer's own language.  This is a user interface in raw form without GUI.  
