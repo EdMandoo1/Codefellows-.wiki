@@ -15,7 +15,7 @@
 
 [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
 
-* Telnet - Port 23 - 
+* Telnet - Port 23 - If you need to get a console screen from a remote device, this allows you to connect to that device remotely, and you’re able to view information on the single terminal screen. ## Not encrypted ##
 * SSH - Port 22 - 
 * DNS - Port 53 -
 * SMTP - Port 25 -
