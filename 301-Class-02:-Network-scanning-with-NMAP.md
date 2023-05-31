@@ -1,7 +1,9 @@
 [What is a Port Scanner and How does it work?](https://www.varonis.com/blog/port-scanning-techniques/)
 
-### What is a port? A port is a virtual location where networking communication starts and ends. To me, it is like a virtual door to direct specific traffic. Channels to organize data flow. 
-### What does a port scanner send to a port to check the current status? It sends a TCP or UDP network packet and asks the port about its current status. 
+### What is a port? A port is a virtual location where networking communication starts and ends. 
+- To me, it is like a virtual door to direct specific traffic. Channels to organize data flow. 
+### What does a port scanner send to a port to check the current status? 
+- It sends a TCP or UDP network packet and asks the port about its current status. 
 ### When a port scanner sends a request to connect, what are the three possible responses?
 - Open, Accepted: The computer responds and asks if there is anything it can do for you.
 - Closed, Not Listening: The computer responds that “This port is currently in use and unavailable at this time.”
