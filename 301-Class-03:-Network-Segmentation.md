@@ -22,8 +22,7 @@
 
 ## Screened subnet explained
 * Used in networks that have both public and private areas, a screened [subnet](https://www.techtarget.com/searchnetworking/definition/subnet) lets users access the internet without exposing the [local area network](https://www.techtarget.com/searchnetworking/definition/local-area-network-LAN) to internet-based cyber attacks or [data breaches](https://www.techtarget.com/searchsecurity/definition/data-breach). It does this by establishing a network between an internal network and an external/presumed hostile network, such as the internet. This ensures that there is no single vulnerable point that could potentially compromise the entire enterprise network. (From [Screened subnet](https://www.techtarget.com/searchsecurity/definition/screened-subnet)
--
-* Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
+
 
 [Classful Subnetting](https://www.professormesser.com/network-plus/n10-008/n10-008-video/classful-subnetting-n10-008/)
 
