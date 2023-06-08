@@ -25,7 +25,7 @@ Check for ACS server software updates: Verify if there are any available softwar
 * Reference: http://vapenik.s.cnl.sk/sec/CCNA%20Security%20prednasky/en_CCNAS_v11_Ch03.pdf
 
 1. What is the role of the NAS in the AAA implementation using an ACS server? Use a diagram.
-- The NAS determines the ISP domain to which a user belongs based on the username entered by the user at login. AAA manages users in the same ISP domain based on the users' access types. [](https://techhub.hpe.com/eginfolib/networking/docs/switches/5510hi/5200-0019b_security_cg/content/images/image8.png)
+- The NAS determines the ISP domain to which a user belongs based on the username entered by the user at login. AAA manages users in the same ISP domain based on the users' access types. ![](https://techhub.hpe.com/eginfolib/networking/docs/switches/5510hi/5200-0019b_security_cg/content/images/image8.png)
 
 [Authentication Methods](https://www.professormesser.com/network-plus/n10-008/n10-008-video/authentication-methods-n10-008/)
 [Defense in Depth](https://www.professormesser.com/network-plus/n10-008/n10-008-video/defense-in-depth-n10-008/)
