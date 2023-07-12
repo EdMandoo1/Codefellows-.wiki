@@ -22,12 +22,13 @@ Availability:
 Redundancy: The ATM can incorporate redundancy measures such as backup power supplies and redundant network connections to ensure uninterrupted service even in the event of power outages or network failures.
 Fault Tolerance: The ATM should be designed to handle hardware or software failures gracefully, ensuring that even in the presence of failures, it can continue to operate and provide access to account balances.
 Disaster Recovery: The ATM can have plans in place to recover from major disruptions or disasters, including data backups, off-site recovery locations, and contingency procedures to restore services as quickly as possible.
-* Name three best practices that support the CIA triad.
+### * Name three best practices that support the CIA triad.
 - Principle of least privilege 
 - Perform regular security assessments 
 - Employee training and awareness
 
-* What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?
+
+### * What are the three stages of the risk management lifecycle? What is each stage’s main goal or objective?
 1. Risk Assessment: The goal of this stage is to identify and assess potential risks to the ATM system and the confidentiality, integrity, and availability of the bank account balances. This involves identifying assets, evaluating vulnerabilities, and analyzing potential threats.
 
 2. Risk Mitigation: In this stage, the objective is to develop and implement strategies to mitigate or reduce the identified risks. This may involve implementing security controls, such as firewalls, intrusion detection systems, and access controls, as well as developing incident response plans and disaster recovery procedures.
