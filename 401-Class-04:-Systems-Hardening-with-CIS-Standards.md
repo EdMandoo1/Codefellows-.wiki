@@ -34,3 +34,8 @@ Following CIS Benchmarks offers several benefits, including:
 * Mitigating Risks: Implementing CIS Benchmarks helps reduce vulnerabilities and mitigate potential risks. By adhering to the recommended security configurations, organizations can proactively address known security weaknesses, enhancing their overall security posture and reducing the likelihood of security incidents or data breaches.
 
 * Cost Savings: By implementing the recommended security configurations from CIS Benchmarks, organizations can potentially save costs associated with security breaches and incidents. Preventing security incidents is often more cost-effective than recovering from them, as the latter may involve expenses related to incident response, forensic investigations, legal liabilities, and reputational damage.
+
+Review additional references: 
+[Center for Internet Security (CIS)](https://www.cisecurity.org/)
+[Basics of the CIS Hardening Guidelines](https://blog.rsisecurity.com/basics-of-the-cis-hardening-guidelines/)
+[Case Study: How CIS Controls Can Limit the Cascading Failures During an Attack](https://www.sans.org/reading-room/whitepapers/casestudies/case-study-cis-controls-limit-cascading-failures-attack-36957)
