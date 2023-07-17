@@ -17,15 +17,18 @@ Now, every time you want to make sure the recipe hasn't been altered, you compar
 
 In the digital world, data hashing works similarly. When a file is stored on the server, a unique hash value is generated based on the file's content. This hash value acts like a fingerprint for the file. Later on, if someone alters even a single character in the file, its hash value will completely change. By comparing the current hash with the original one, you can easily detect whether the file has been tampered with or remains intact.
 * How is hashing and encryption different? 
-a. Purpose:
+
+A. Purpose:
 
 Hashing is primarily used for data integrity verification. It generates a fixed-size unique hash value for a piece of data, such as a file or password, making it easy to detect changes or corruption in the data.
 Encryption, on the other hand, is used for data confidentiality. It transforms the original data into an unreadable format using an encryption key, and only authorized parties with the corresponding decryption key can access and understand the original data.
-b. Reversibility:
+
+B. Reversibility:
 
 Hashing is a one-way function, meaning it cannot be reversed. Once data is hashed, you cannot get back the original data from the hash value. It is designed for data verification, not retrieval.
 Encryption is a two-way process; it can be reversed with the proper decryption key, allowing the original data to be recovered.
-c. Use Cases:
+
+C. Use Cases:
 
 Hashing is commonly used for storing passwords securely. Instead of storing actual passwords, systems store their hash values. When a user attempts to log in, the entered password is hashed, and its hash is compared with the stored hash to verify the authenticity.
 Encryption is utilized to protect sensitive data during transmission or when stored in an insecure environment. It's used for securing emails, online transactions, and confidential files.
