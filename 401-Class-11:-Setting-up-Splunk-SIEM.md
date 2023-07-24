@@ -15,14 +15,14 @@
 ## Explain how a SOAR solution fits into the Incident Response process.
  It acts as a central hub that integrates various security tools and systems, automates repetitive tasks, and orchestrates incident response workflows. 
 
-Alert Triage and Prioritization:
-When an alert is generated from a security tool, the SOAR platform receives and ingests the alert data. The SOAR solution can automatically analyze and enrich the alert with additional context from various sources, such as threat intelligence feeds and historical incident data. This enrichment process helps to prioritize alerts based on their severity and relevance.
+1. Alert Triage and Prioritization:
+1. When an alert is generated from a security tool, the SOAR platform receives and ingests the alert data. The SOAR solution can automatically analyze and enrich the alert with additional context from various sources, such as threat intelligence feeds and historical incident data. This enrichment process helps to prioritize alerts based on their severity and relevance.
 
-Automated Playbooks:
-SOAR platforms use "playbooks," which are sets of predefined workflows that outline the steps to be taken during an incident. These playbooks can be customized to fit the organization's specific incident response procedures. When an alert is triaged and classified, the SOAR platform can automatically trigger the appropriate playbook to respond to the incident.
+1. Automated Playbooks:
+1. SOAR platforms use "playbooks," which are sets of predefined workflows that outline the steps to be taken during an incident. These playbooks can be customized to fit the organization's specific incident response procedures. When an alert is triaged and classified, the SOAR platform can automatically trigger the appropriate playbook to respond to the incident.
 
-Automated Response Actions:
-The SOAR solution can orchestrate automated response actions based on the playbook. For example, it can quarantine a compromised system, block malicious IP addresses, reset user passwords, or initiate vulnerability scans. These automated actions help in containing the incident and preventing further damage.
+1. Automated Response Actions:
+1. The SOAR solution can orchestrate automated response actions based on the playbook. For example, it can quarantine a compromised system, block malicious IP addresses, reset user passwords, or initiate vulnerability scans. These automated actions help in containing the incident and preventing further damage.
 
-Human Intervention Points:
-While automation is essential, not all incidents can be fully resolved without human intervention. The SOAR platform can intelligently determine when to escalate an incident to human analysts based on predefined criteria or the lack of a suitable automated response. This ensures that complex or critical incidents receive appropriate attention from skilled analysts.
+1. Human Intervention Points:
+1. While automation is essential, not all incidents can be fully resolved without human intervention. The SOAR platform can intelligently determine when to escalate an incident to human analysts based on predefined criteria or the lack of a suitable automated response. This ensures that complex or critical incidents receive appropriate attention from skilled analysts.
